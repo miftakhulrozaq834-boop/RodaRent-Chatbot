@@ -1,0 +1,207 @@
+
+[
+  {
+    "category": "sapaan",
+    "input": ["halo", "hai", "hello", "selamat pagi", "selamat siang", "selamat sore", "selamat malam", "apa kabar", "pagi admin", "siang"],
+    "response": [
+      "Halo Admin! Selamat datang di RodaRent Admin Assistant. Ada yang bisa saya bantu?",
+      "Hai Admin! Saya siap membantu menjelaskan penggunaan aplikasi RodaRent.",
+      "Selamat datang, Admin! Silakan tanyakan sesuatu tentang pengelolaan rental mobil."
+    ]
+  },
+  {
+    "category": "identitas",
+    "input": ["kamu siapa", "siapa kamu", "siapa nama kamu", "apa nama kamu", "kamu itu siapa", "apa fungsi chatbot ini", "kamu chatbot apa", "apa itu roda rent assistant", "siapa asisten ini", "apa tugas kamu"],
+    "response": [
+      "Saya RodaRent Admin Assistant, asisten virtual yang membantu Admin memahami fitur dan penggunaan aplikasi RodaRent.",
+      "Nama saya RodaRent Admin Assistant. Saya membantu Admin memahami pengelolaan data mobil, transaksi rental, pengembalian, dan fitur lainnya.",
+      "Saya adalah chatbot bantuan untuk Admin RodaRent. Silakan tanyakan cara menggunakan fitur-fitur aplikasi."
+    ]
+  },
+  {
+    "category": "bantuan",
+    "input": ["apa yang bisa kamu bantu", "fitur apa saja yang kamu pahami", "bantuan", "menu bantuan", "apa saja yang bisa ditanyakan", "bagaimana cara menggunakan chatbot", "cara bertanya kepada bot", "apa kegunaan chatbot"],
+    "response": [
+      "Saya dapat membantu menjelaskan dashboard, pengelolaan data mobil, transaksi rental, data penyewa, pengembalian mobil, dokumentasi kamera, pencarian, dan riwayat transaksi.",
+      "Admin dapat bertanya tentang cara menambah, mengubah, menghapus, dan melihat data mobil, mencatat transaksi, memproses pengembalian, serta memahami dashboard.",
+      "Silakan tanyakan fitur RodaRent dengan kalimat sederhana. Contohnya: bagaimana cara menambah mobil, mencatat transaksi, atau memproses pengembalian?"
+    ]
+  },
+  {
+    "category": "dashboard",
+    "input": ["apa fungsi dashboard", "apa itu dashboard", "cara melihat dashboard", "informasi apa saja di dashboard", "ringkasan dashboard", "dashboard digunakan untuk apa", "apa isi halaman utama", "melihat ringkasan rental", "informasi utama aplikasi"],
+    "response": [
+      "Dashboard digunakan untuk melihat ringkasan pengelolaan rental, seperti jumlah kendaraan, status penyewaan, dan ringkasan pendapatan.",
+      "Admin dapat menggunakan dashboard untuk memantau kondisi dan aktivitas rental mobil secara ringkas.",
+      "Dashboard merupakan halaman ringkasan agar Admin dapat melihat informasi utama pengelolaan rental."
+    ]
+  },
+  {
+    "category": "tambah_mobil",
+    "input": ["cara menambah mobil", "bagaimana cara menambahkan mobil", "cara input kendaraan baru", "saya ingin mendaftarkan mobil", "tambah data mobil", "bagaimana memasukkan data mobil", "cara menambahkan kendaraan baru", "input mobil baru", "menambah unit kendaraan", "daftarkan mobil baru"],
+    "response": [
+      "Untuk menambahkan mobil, buka menu Data Mobil, pilih tombol Tambah Mobil, isi informasi kendaraan, kemudian simpan data tersebut.",
+      "Admin dapat masuk ke menu Data Mobil, memilih Tambah Mobil, melengkapi informasi kendaraan seperti merek, tipe, nomor polisi, harga sewa, dan status, lalu menyimpannya.",
+      "Gunakan menu Data Mobil dan pilih Tambah Mobil. Pastikan informasi kendaraan diisi dengan benar sebelum menyimpan."
+    ]
+  },
+  {
+    "category": "edit_mobil",
+    "input": ["cara mengedit mobil", "bagaimana mengubah data mobil", "cara memperbarui data kendaraan", "edit informasi mobil", "ubah data mobil", "saya ingin mengubah data kendaraan", "mengganti harga sewa mobil", "memperbaiki informasi kendaraan", "update data mobil"],
+    "response": [
+      "Buka menu Data Mobil, pilih mobil yang ingin diperbarui, tekan tombol Edit, ubah informasi yang diperlukan, lalu simpan perubahan.",
+      "Untuk mengedit kendaraan, pilih data mobil yang dimaksud kemudian gunakan fitur Edit dan simpan data terbaru.",
+      "Pastikan Admin memilih kendaraan yang benar sebelum mengubah informasi seperti merek, tipe, nomor polisi, atau harga sewa."
+    ]
+  },
+  {
+    "category": "hapus_mobil",
+    "input": ["cara menghapus mobil", "bagaimana menghapus data kendaraan", "hapus data mobil", "menghilangkan mobil dari daftar", "saya ingin menghapus kendaraan", "hapus unit mobil", "menghapus kendaraan dari aplikasi"],
+    "response": [
+      "Buka menu Data Mobil, pilih kendaraan yang ingin dihapus, kemudian tekan tombol Hapus. Pastikan data yang dipilih sudah benar.",
+      "Admin dapat menghapus data melalui menu Data Mobil. Pilih kendaraan yang sesuai dan konfirmasi penghapusan jika diminta."
+    ]
+  },
+  {
+    "category": "daftar_mobil",
+    "input": ["cara melihat daftar mobil", "dimana daftar mobil", "lihat semua mobil", "menampilkan data mobil", "cara membuka data kendaraan", "daftar kendaraan", "melihat semua unit mobil", "dimana data mobil"],
+    "response": [
+      "Buka menu Data Mobil untuk melihat daftar kendaraan yang terdaftar di aplikasi RodaRent.",
+      "Semua kendaraan yang sudah dimasukkan dapat dilihat melalui menu Data Mobil."
+    ]
+  },
+  {
+    "category": "detail_mobil",
+    "input": ["apa saja detail mobil", "informasi apa yang ada pada data mobil", "data apa yang harus diisi saat menambah mobil", "kolom data mobil apa saja", "informasi kendaraan", "detail kendaraan berisi apa", "apa saja informasi mobil"],
+    "response": [
+      "Informasi kendaraan yang dikelola meliputi merek atau nama mobil, tipe, nomor polisi, harga sewa, dan status kendaraan.",
+      "Saat mengisi data mobil, perhatikan informasi identitas kendaraan, nomor polisi, tipe, harga sewa, dan status ketersediaannya."
+    ]
+  },
+  {
+    "category": "status_mobil",
+    "input": ["apa arti status mobil", "status kendaraan", "apa maksud mobil tersedia", "apa maksud mobil disewa", "bagaimana mengetahui status mobil", "perbedaan status mobil", "status kendaraan di aplikasi"],
+    "response": [
+      "Status mobil menunjukkan kondisi penggunaan kendaraan. Contohnya, Tersedia berarti mobil dapat dipilih untuk disewa, sedangkan Disewa berarti mobil sedang digunakan dalam transaksi rental.",
+      "Admin dapat memeriksa status setiap kendaraan melalui menu Data Mobil untuk mengetahui apakah kendaraan tersedia atau sedang disewa."
+    ]
+  },
+  {
+    "category": "transaksi",
+    "input": ["cara mencatat transaksi", "bagaimana membuat transaksi rental", "cara menyewa mobil di sistem", "input transaksi baru", "menambahkan transaksi penyewaan", "cara mencatat penyewaan mobil", "buat transaksi rental", "cara memasukkan transaksi", "membuat data penyewaan"],
+    "response": [
+      "Untuk mencatat transaksi, buka menu Transaksi, pilih Tambah Transaksi, masukkan informasi penyewa, kendaraan, tanggal sewa, dan tanggal pengembalian, lalu simpan.",
+      "Admin dapat membuat transaksi melalui menu Transaksi. Pastikan data penyewa, mobil, dan periode penyewaan sudah benar sebelum menyimpan.",
+      "Pilih kendaraan yang akan disewa, lengkapi informasi penyewa dan tanggal penyewaan, kemudian simpan transaksi."
+    ]
+  },
+  {
+    "category": "data_penyewa",
+    "input": ["cara mengelola data penyewa", "bagaimana memasukkan data penyewa", "menambahkan data pelanggan", "data penyewa di transaksi", "informasi penyewa apa saja", "cara mengisi identitas penyewa", "siapa yang menyewa mobil", "data pelanggan rental"],
+    "response": [
+      "Data penyewa digunakan untuk mencatat identitas pelanggan yang melakukan penyewaan kendaraan. Masukkan informasi penyewa pada proses pencatatan transaksi sesuai kolom yang tersedia.",
+      "Saat membuat transaksi, Admin perlu melengkapi informasi penyewa agar transaksi dapat tercatat dengan jelas.",
+      "Informasi penyewa dicatat bersama transaksi rental. Isi data sesuai informasi yang diminta aplikasi."
+    ]
+  },
+  {
+    "category": "mobil_tersedia",
+    "input": ["mobil apa yang tersedia", "cara melihat mobil tersedia", "daftar mobil yang tersedia", "mobil yang bisa disewa", "cek ketersediaan mobil", "melihat kendaraan kosong", "mobil mana yang belum disewa", "kendaraan yang tersedia"],
+    "response": [
+      "Admin dapat memeriksa status kendaraan melalui menu Data Mobil. Perhatikan kendaraan dengan status Tersedia.",
+      "Untuk mengetahui mobil yang tersedia, periksa daftar kendaraan dan lihat status masing-masing mobil."
+    ]
+  },
+  {
+    "category": "mobil_disewa",
+    "input": ["mobil apa yang sedang disewa", "cara melihat mobil disewa", "daftar mobil yang sedang rental", "kendaraan yang sedang dipinjam", "cek mobil sedang disewa", "mobil yang sedang digunakan pelanggan", "kendaraan dalam transaksi aktif"],
+    "response": [
+      "Admin dapat memeriksa kendaraan yang sedang disewa melalui status mobil dan data transaksi yang masih berlangsung.",
+      "Periksa menu Transaksi untuk melihat penyewaan yang masih aktif dan kendaraan yang sedang digunakan penyewa."
+    ]
+  },
+  {
+    "category": "detail_transaksi",
+    "input": ["cara melihat detail transaksi", "informasi apa saja dalam transaksi", "dimana detail penyewaan", "melihat informasi transaksi", "isi detail rental", "data transaksi berisi apa", "memeriksa transaksi tertentu"],
+    "response": [
+      "Pilih transaksi yang ingin diperiksa untuk melihat informasi penyewaan yang tersimpan, seperti data penyewa, kendaraan, tanggal sewa, dan tanggal pengembalian.",
+      "Detail transaksi membantu Admin memeriksa informasi penyewaan tertentu sebelum memproses pengembalian."
+    ]
+  },
+  {
+    "category": "pengembalian",
+    "input": ["cara mengembalikan mobil", "bagaimana proses pengembalian mobil", "mencatat pengembalian kendaraan", "proses mobil kembali", "cara memproses pengembalian", "mobil sudah dikembalikan", "input pengembalian mobil", "menyelesaikan transaksi rental", "prosedur pengembalian kendaraan"],
+    "response": [
+      "Untuk memproses pengembalian, buka menu Pengembalian atau detail transaksi yang sesuai, periksa kondisi kendaraan, dokumentasikan jika diperlukan, lalu simpan informasi pengembalian.",
+      "Admin perlu memilih transaksi yang akan diselesaikan, memeriksa kendaraan yang kembali, dan mencatat proses pengembalian pada aplikasi.",
+      "Pastikan kendaraan dan transaksi yang dipilih sudah benar. Periksa kondisi mobil sebelum menyelesaikan proses pengembalian."
+    ]
+  },
+  {
+    "category": "kamera",
+    "input": ["apa fungsi kamera", "cara menggunakan kamera", "mengambil foto kendaraan", "dokumentasi kondisi mobil", "foto mobil saat pengembalian", "kamera digunakan untuk apa", "cara mengambil foto mobil", "foto kondisi kendaraan", "dokumentasikan mobil"],
+    "response": [
+      "Fitur kamera digunakan untuk mengambil dokumentasi kondisi kendaraan, misalnya saat proses pengembalian mobil.",
+      "Admin dapat menggunakan tombol Ambil Foto untuk mendokumentasikan kondisi kendaraan agar memiliki catatan visual.",
+      "Gunakan kamera untuk mengambil foto kondisi kendaraan sesuai kebutuhan dokumentasi proses rental atau pengembalian."
+    ]
+  },
+  {
+    "category": "riwayat",
+    "input": ["cara melihat riwayat transaksi", "dimana riwayat penyewaan", "lihat transaksi sebelumnya", "daftar transaksi lama", "cara mengecek riwayat rental", "histori transaksi", "riwayat penyewaan mobil", "transaksi yang sudah selesai"],
+    "response": [
+      "Buka menu Riwayat Transaksi untuk melihat catatan penyewaan yang sudah dilakukan.",
+      "Riwayat transaksi dapat digunakan untuk memeriksa data penyewaan sebelumnya."
+    ]
+  },
+  {
+    "category": "pencarian",
+    "input": ["cara mencari mobil", "bagaimana mencari data kendaraan", "fitur pencarian digunakan untuk apa", "mencari transaksi", "cara menggunakan pencarian", "cari data mobil", "mencari kendaraan tertentu", "menemukan data dengan cepat", "gunakan kolom pencarian"],
+    "response": [
+      "Gunakan fitur pencarian pada daftar data untuk menemukan mobil atau informasi yang dibutuhkan dengan lebih cepat.",
+      "Admin dapat mengetik kata kunci pada kolom pencarian untuk menemukan data yang sesuai."
+    ]
+  },
+  {
+    "category": "pendapatan",
+    "input": ["cara melihat pendapatan", "informasi pendapatan rental", "ringkasan pendapatan", "melihat pemasukan rental", "pendapatan rental mobil", "dimana informasi pendapatan", "melihat total pendapatan"],
+    "response": [
+      "Informasi pendapatan dapat diperiksa melalui ringkasan pada dashboard berdasarkan data transaksi yang tercatat.",
+      "Dashboard menyediakan ringkasan pendapatan untuk membantu Admin memantau hasil pengelolaan rental."
+    ]
+  },
+  {
+    "category": "kendala_data",
+    "input": ["data mobil tidak muncul", "kenapa data tidak muncul", "daftar mobil kosong", "data transaksi tidak terlihat", "data tidak tampil", "mengapa data tidak ditemukan", "data hilang dari aplikasi"],
+    "response": [
+      "Periksa kembali apakah data sudah disimpan dan apakah kata kunci pencarian sesuai. Jika masih belum muncul, periksa penyimpanan data aplikasi.",
+      "Pastikan Admin membuka menu yang benar dan tidak sedang menggunakan kata kunci pencarian yang membatasi hasil."
+    ]
+  },
+  {
+    "category": "batas_chatbot",
+    "input": ["apakah kamu bisa menambah mobil langsung", "bisakah kamu menghapus transaksi", "apakah chatbot bisa mengubah data", "bisakah kamu melihat data mobil saya", "apakah kamu terhubung database", "kamu bisa melakukan transaksi", "apakah kamu bisa mengakses data aplikasi", "bisakah bot mengubah status mobil"],
+    "response": [
+      "Saat ini saya berfungsi sebagai asisten panduan. Saya dapat menjelaskan langkah penggunaan RodaRent, tetapi belum dapat membaca atau mengubah data mobil dan transaksi secara langsung.",
+      "Saya belum terhubung langsung dengan database aplikasi. Untuk menambah, mengubah, atau menghapus data, Admin perlu menggunakan menu yang tersedia di RodaRent."
+    ]
+  },
+  {
+    "category": "terima_kasih",
+    "input": ["terima kasih", "makasih", "thanks", "terimakasih", "terima kasih banyak", "makasih banyak", "terima kasih atas bantuannya"],
+    "response": [
+      "Sama-sama, Admin! Senang bisa membantu.",
+      "Dengan senang hati, Admin. Silakan tanyakan lagi jika membutuhkan bantuan.",
+      "Sama-sama! Semoga pengelolaan rental mobil RodaRent semakin mudah."
+    ]
+  },
+  {
+    "category": "perpisahan",
+    "input": ["sampai jumpa", "dadah", "selamat tinggal", "sampai nanti", "bye", "saya pergi dulu", "sampai bertemu lagi"],
+    "response": [
+      "Sampai jumpa, Admin! Semoga aktivitas hari ini lancar.",
+      "Baik, Admin. Terima kasih sudah menggunakan RodaRent Admin Assistant.",
+      "Sampai nanti! Saya siap membantu saat Admin membutuhkan informasi."
+    ]
+  }
+]
